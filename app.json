@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "今日小确幸",
+    "slug": "goodday-app",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF8F0"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.goodday.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFF8F0"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.goodday.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-font",
+        {
+          "fonts": ["node_modules/@expo-google-fonts/nunito/400Regular/Nunito_400Regular.ttf", "node_modules/@expo-google-fonts/nunito/700Bold/Nunito_700Bold.ttf", "node_modules/@expo-google-fonts/nunito/600SemiBold/Nunito_600SemiBold.ttf"]
+        }
+      ]
+    ]
+  }
+}
